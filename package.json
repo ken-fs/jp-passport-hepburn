@@ -1,0 +1,44 @@
+{
+  "name": "jp-passport-hepburn",
+  "version": "1.0.0",
+  "description": "Zero-dependency Japanese Passport Hepburn (外務省ヘボン式) & Kunrei-shiki romaji converter with OH long-vowel and batch TSV support",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jianwei Li",
+  "homepage": "https://kantankeisan.com/romaji/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ken-fs/jp-passport-hepburn.git"
+  },
+  "keywords": [
+    "japanese",
+    "romaji",
+    "hepburn",
+    "passport",
+    "kunrei",
+    "kana",
+    "nlp",
+    "typescript"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/index.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
